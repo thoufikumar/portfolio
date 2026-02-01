@@ -1,0 +1,67 @@
+/* ========================================
+   DESIGNER ABOUT SECTION
+   ======================================== */
+
+.designer-about {
+    background: var(--color-bg-alt);
+}
+
+.about-intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto var(--space-12);
+}
+
+.about-lead {
+    font-size: var(--text-lg);
+    line-height: 1.8;
+    color: var(--color-text);
+}
+
+/* About Cards */
+.about-cards {
+    margin-top: var(--space-8);
+}
+
+.about-card {
+    text-align: center;
+    padding: var(--space-6);
+}
+
+.about-card-image {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto var(--space-4);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: var(--color-bg);
+}
+
+.about-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-card h4 {
+    margin-bottom: var(--space-3);
+    color: var(--color-text);
+}
+
+.about-card p {
+    font-size: var(--text-sm);
+    margin-bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .about-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .about-cards {
+        grid-template-columns: 1fr;
+    }
+}

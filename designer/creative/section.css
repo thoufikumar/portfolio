@@ -1,0 +1,46 @@
+/* ========================================
+   DESIGNER CREATIVE SECTION
+   ======================================== */
+
+.designer-creative {
+    background: var(--color-bg-alt);
+}
+
+.creative-grid {
+    gap: var(--space-8);
+}
+
+.creative-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.creative-card .card-image {
+    height: 280px;
+    margin-bottom: 0;
+    border-radius: 0;
+}
+
+.creative-card .card-image img {
+    height: 100%;
+}
+
+.creative-content {
+    padding: var(--space-6);
+}
+
+.creative-content h4 {
+    margin-bottom: var(--space-2);
+}
+
+.creative-content p {
+    margin-bottom: 0;
+    font-size: var(--text-sm);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .creative-grid {
+        grid-template-columns: 1fr;
+    }
+}

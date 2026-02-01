@@ -1,0 +1,71 @@
+/* ========================================
+   FLUTTER CONTACT SECTION
+   ======================================== */
+
+.flutter-contact {
+    background: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 100%);
+}
+
+.flutter-contact .contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-12);
+    align-items: start;
+}
+
+.flutter-contact .contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.flutter-contact .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-4);
+}
+
+.flutter-contact .contact-icon {
+    font-size: 1.5rem;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 2px 8px var(--color-shadow);
+}
+
+.flutter-contact .contact-item h4 {
+    margin-bottom: var(--space-1);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+}
+
+.flutter-contact .contact-item a {
+    color: var(--color-text);
+    font-weight: 500;
+    transition: color var(--transition-fast);
+}
+
+.flutter-contact .contact-item a:hover {
+    color: #0288d1;
+}
+
+.flutter-contact .contact-form-wrapper {
+    padding: var(--space-8);
+}
+
+.flutter-contact .btn-submit {
+    width: 100%;
+    padding: var(--space-4);
+    font-size: var(--text-base);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .flutter-contact .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+}

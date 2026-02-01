@@ -1,0 +1,97 @@
+/* ========================================
+   FLUTTER PROJECTS SECTION
+   ======================================== */
+
+.flutter-projects {
+    background: var(--color-bg-alt);
+}
+
+.flutter-projects-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-12);
+}
+
+.flutter-project-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-10);
+    align-items: center;
+    background: var(--color-bg);
+    border-radius: var(--radius-2xl);
+    padding: var(--space-8);
+    box-shadow: 0 4px 20px var(--color-shadow);
+}
+
+.flutter-project-card:nth-child(even) {
+    direction: rtl;
+}
+
+.flutter-project-card:nth-child(even)>* {
+    direction: ltr;
+}
+
+/* Project Screens */
+.project-screens {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.main-screen {
+    width: 220px;
+    height: 440px;
+    object-fit: cover;
+    border-radius: var(--radius-xl);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Project Info */
+.project-info h3 {
+    font-size: var(--text-2xl);
+    margin-bottom: var(--space-4);
+}
+
+.project-info p {
+    font-size: var(--text-base);
+    margin-bottom: var(--space-4);
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-bottom: var(--space-6);
+}
+
+.view-project-btn {
+    width: auto;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+
+    .flutter-project-card,
+    .flutter-project-card:nth-child(even) {
+        grid-template-columns: 1fr;
+        direction: ltr;
+        text-align: center;
+    }
+
+    .project-info {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-tech {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 640px) {
+    .main-screen {
+        width: 180px;
+        height: 360px;
+    }
+}

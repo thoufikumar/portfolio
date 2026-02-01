@@ -1,0 +1,157 @@
+/* ========================================
+   ART HERO SECTION
+   ======================================== */
+
+.art-hero {
+    min-height: calc(100vh - var(--nav-height));
+    display: flex;
+    align-items: center;
+    padding: var(--space-16) 0;
+    background: linear-gradient(135deg, #fef3c7 0%, #fce7f3 50%, #e0e7ff 100%);
+}
+
+.art-hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-12);
+    align-items: center;
+}
+
+.art-hero-text {
+    max-width: 500px;
+}
+
+/* Art Badge */
+.art-badge {
+    background: rgba(236, 72, 153, 0.1);
+    color: #ec4899;
+}
+
+/* Teshart Title */
+.art-title {
+    font-size: 5rem;
+    font-weight: 800;
+    margin-bottom: var(--space-6);
+    background: linear-gradient(135deg, #ec4899, #8b5cf6, #3b82f6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1;
+}
+
+.art-tagline {
+    font-size: var(--text-xl);
+    color: var(--color-text-muted);
+    line-height: 1.7;
+    margin-bottom: var(--space-8);
+}
+
+/* Art Button */
+.btn-art {
+    background: linear-gradient(135deg, #ec4899, #8b5cf6);
+    color: white;
+}
+
+.btn-art:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4);
+}
+
+/* Collage */
+.art-hero-visual {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.art-collage {
+    position: relative;
+    width: 400px;
+    height: 450px;
+}
+
+.collage-img {
+    position: absolute;
+    border-radius: var(--radius-xl);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    object-fit: cover;
+    transition: transform var(--transition-base);
+}
+
+.collage-img:hover {
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+.collage-1 {
+    width: 200px;
+    height: 280px;
+    top: 0;
+    left: 0;
+    transform: rotate(-5deg);
+}
+
+.collage-2 {
+    width: 180px;
+    height: 240px;
+    top: 30px;
+    right: 0;
+    transform: rotate(3deg);
+}
+
+.collage-3 {
+    width: 160px;
+    height: 200px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%) rotate(-2deg);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .art-hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .art-hero-text {
+        max-width: 100%;
+        order: 2;
+    }
+
+    .art-hero-visual {
+        order: 1;
+    }
+
+    .art-hero .hero-actions {
+        justify-content: center;
+        display: flex;
+        gap: var(--space-4);
+    }
+
+    .art-collage {
+        width: 300px;
+        height: 350px;
+    }
+
+    .collage-1 {
+        width: 150px;
+        height: 210px;
+    }
+
+    .collage-2 {
+        width: 130px;
+        height: 180px;
+    }
+
+    .collage-3 {
+        width: 120px;
+        height: 150px;
+    }
+}
+
+@media (max-width: 768px) {
+    .art-title {
+        font-size: 3.5rem;
+    }
+}
